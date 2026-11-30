@@ -6,7 +6,7 @@ require_once __DIR__ . '/config.php';
         <!-- Brand Logo -->
         <div class="sidebar-logo">
             <a href="index.php">
-                <img src="assets/images/logo.png" alt="S&amp;V Associates Logo" class="sidebar-logo-img">
+                <img src="assets/images/logo.jpg" alt="S&amp;V Associates Logo" class="sidebar-logo-img">
             </a>
         </div>
 
